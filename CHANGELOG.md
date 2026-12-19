@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.2.1](https://github.com/kbrockhoff/terraform-aws-s3backend/compare/v0.2.0...v0.2.1) (2026-12-19)
+
+
+### Bug Fixes
+
+* correct cron expression ([#12](https://github.com/kbrockhoff/terraform-aws-s3backend/issues/12)) ([27aab27](https://github.com/kbrockhoff/terraform-aws-s3backend/commit/27aab274507a38697f6009befd02743c143645ee))
+
 ## [0.2.0](https://github.com/kbrockhoff/terraform-aws-s3backend/compare/v0.1.0...v0.2.0) (2026-10-17)
 
 
